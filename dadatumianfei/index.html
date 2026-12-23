@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>达达兔免费电影院_在线免费观影推荐_达达兔电影资源导航</title>
+<meta name="description" content="达达兔免费电影院提供在线免费观影推荐与达达兔电影资源导航，涵盖热播影片、高分影单、观影攻略与片库筛选，帮助影迷快速找到想看的电影。">
+<meta name="keywords" content="达达兔免费电影院,在线免费观影,达达兔电影资源,免费电影推荐">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.dadatu-cinema.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="达达兔免费电影院_在线免费观影推荐_达达兔电影资源导航">
+<meta property="og:description" content="达达兔免费电影院提供在线免费观影推荐与达达兔电影资源导航，涵盖热播影片、高分影单与观影攻略。">
+<style>
+:root{
+  --brand:#3b3f8f;
+  --brand-2:#5b6ee1;
+  --accent:#f2a341;
+  --accent-soft:#fdf0dc;
+  --ink:#1e2238;
+  --ink-2:#4a5068;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --ok:#1f8f5e;
+  --shadow:0 10px 30px rgba(38,45,90,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  padding:.42rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:#e8ebfa;color:var(--brand);text-decoration:none}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(91,110,225,.28),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(242,163,65,.20),transparent 62%),
+    linear-gradient(155deg,#23274d,#3b3f8f 55%,#4a55b8);
+  color:#fff;padding:3.4rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:38px 38px;opacity:.5;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.28;margin:0 0 .9rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{color:#e2e6ff;margin:0 0 1.4rem;font-size:1.02rem;max-width:38rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.72rem 1.25rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#3a2400;box-shadow:0 8px 22px rgba(242,163,65,.35)}
+.btn-primary:hover{background:#ffb959}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.22);padding-top:1.1rem}
+.hero-stats b{display:block;font-size:1.4rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:#c6cdf5}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;font-weight:700}
+.film-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.film-list li{display:flex;align-items:center;gap:.7rem;background:rgba(255,255,255,.10);border-radius:11px;padding:.5rem .6rem}
+.film-list img{width:56px;height:78px;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.film-list strong{display:block;font-size:.93rem;color:#fff}
+.film-list small{color:#c6cdf5;font-size:.79rem}
+
+/* ===== sections ===== */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:#e8ebfa;padding:.22rem .65rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;font-weight:800}
+.section-head p{margin:0;color:var(--ink-2);max-width:52rem}
+
+/* ===== filters ===== */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 240px}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border-radius:11px;
+  border:1px solid var(--line);background:#fbfcff;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(91,110,225,.18)}
+.search-box::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:1.15rem}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(59,63,143,.28)}
+.result-tip{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem}
+.result-tip b{color:var(--brand)}
+
+/* ===== film grid ===== */
+.film-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
+.film-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.film-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d0f2}
+.film-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9ecf8}
+.film-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.film-card:hover .film-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(30,34,56,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.18rem .55rem;border-radius:7px;letter-spacing:.03em;
+}
+.score{
+  position:absolute;bottom:.6rem;right:.6rem;background:var(--accent);color:#3a2400;
+  font-size:.78rem;font-weight:800;padding:.16rem .5rem;border-radius:7px;
+}
+.film-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.film-body h3{margin:0;font-size:1.02rem;font-weight:800;line-height:1.4}
+.film-meta{font-size:.82rem;color:var(--ink-2);display:flex;gap:.5rem;flex-wrap:wrap}
+.film-body p{margin:0;font-size:.89rem;color:var(--ink-2);flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.35rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  border-radius:9px;padding:.34rem .68rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fdecec;border-color:#f2b6b6;color:#c2394b}
+.mini-btn.saved{background:#eaf7f0;border-color:#a9dfc3;color:var(--ok)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== editorial columns ===== */
+.two-col{display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem;align-items:start}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:.1rem 0 .7rem;font-size:1.08rem;font-weight:800}
+.panel p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem}
+.panel p:last-child{margin-bottom:0}
+.guide-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.guide-list li{
+  display:flex;gap:.75rem;align-items:flex-start;
+  border-bottom:1px dashed var(--line);padding-bottom:.7rem;
+}
+.guide-list li:last-child{border-bottom:0;padding-bottom:0}
+.guide-num{
+  flex:0 0 auto;width:28px;height:28px;border-radius:9px;background:#e8ebfa;color:var(--brand);
+  display:grid;place-items:center;font-size:.86rem;font-weight:800;
+}
+.guide-list strong{display:block;font-size:.94rem}
+.guide-list span{font-size:.86rem;color:var(--ink-2)}
+
+/* ===== news / timeline ===== */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-card:hover{border-color:#c8d0f2;box-shadow:var(--shadow)}
+.news-date{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.news-card h3{font-size:1rem;margin:.4rem 0 .5rem;font-weight:800}
+.news-card p{margin:0;font-size:.89rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f8f9fe}
+.faq-q .arrow{color:var(--brand-2);font-size:1.05rem;transition:transform .22s}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{
+  display:none;padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-2);
+  border-top:1px solid var(--line);padding-top:.85rem;
+}
+.faq-item.open .faq-a{display:block}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(140deg,#2b2f5e,#3b3f8f 60%,#5b6ee1);
+  color:#fff;border-radius:20px;padding:2.2rem 1.6rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta p{margin:0 auto 1.2rem;color:#dfe4ff;max-width:46rem;font-size:.95rem}
+
+/* ===== footer ===== */
+.site-footer{background:#1b1f3a;color:#b9c0e0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;margin:0 0 .7rem;color:#b9c0e0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9c0e0;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8e96bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== floating ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:13px;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1e2238;color:#fff;padding:.65rem 1.1rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem;display:none;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.72rem .9rem;font-size:.96rem}
+  .hero{padding:2.4rem 0 2.6rem}
+  .film-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.8rem}
+  .film-body{padding:.75rem .8rem .9rem}
+  .film-body h3{font-size:.94rem}
+  .panel{padding:1.1rem 1.15rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.2rem}
+}
+@media (max-width:420px){
+  .film-grid{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"达达兔免费电影院",
+  "url":"https://www.dadatu-cinema.example/",
+  "description":"达达兔免费电影院提供在线免费观影推荐与达达兔电影资源导航，涵盖热播影片、高分影单与观影攻略。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dadatu-cinema.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"达达兔免费电影院",
+    "logo":"https://www.dadatu-cinema.example/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="达达兔免费电影院首页">
+      <span class="logo-mark" aria-hidden="true">达</span>
+      <span>达达兔免费电影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#films">热播片库</a>
+      <a href="#guide">观影指南</a>
+      <a href="#picks">精选影单</a>
+      <a href="#news">观影资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>达达兔免费电影院：把<em>在线免费观影</em>做成一件顺手的小事</h1>
+        <p class="lead">从热播新片到高分老片，从华语佳作到海外口碑片，达达兔免费电影院把分散的达达兔电影资源整理成一眼能看懂的清单，配合标签筛选与清晰分类，让每一次找片都不再绕远路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">进入片库筛选</a>
+          <a class="btn btn-ghost" href="#guide">先看观影指南</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><b id="statFilms">12</b><span>精选影片条目</span></div>
+          <div><b>5</b><span>内容专题栏目</span></div>
+          <div><b>每日</b><span>更新片单与资讯</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热门观影推荐">
+        <h2>本周热度榜 · 达达兔电影资源</h2>
+        <ul class="film-list">
+          <li>
+            <img src="https://picsum.photos/seed/ddt-a/120/168" alt="达达兔免费电影院热播影片《逆光海岸》的观影封面" loading="lazy">
+            <div><strong>逆光海岸</strong><small>剧情 · 2026 · 评分 8.6</small></div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/ddt-b/120/168" alt="热播科幻影片《零号轨道》的观影封面" loading="lazy">
+            <div><strong>零号轨道</strong><small>科幻 · 2026 · 评分 8.2</small></div>
+          </li>
+          <li>
+            <img src="https://picsum.photos/seed/ddt-c/120/168" alt="口碑喜剧影片《街角放映机》的观影封面" loading="lazy">
+            <div><strong>街角放映机</strong><small>喜剧 · 2025 · 评分 8.0</small></div>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 片库 -->
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">在线免费观影</span>
+        <h2>热播片库：按类型与关键词快速定位</h2>
+        <p>片库按题材、年份和口碑三个维度整理条目。你可以直接输入片名或关键词，也可以点击下方标签切换类型；筛选结果会即时刷新，卡片上的赞与收藏按钮会保留你的选择状态。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索影片</label>
+          <input id="searchInput" type="search" placeholder="输入片名、题材或关键词，如：悬疑 / 家庭 / 海岸" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="影片类型筛选">
+          <button class="tag-btn" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" type="button" data-tag="剧情" aria-pressed="false">剧情</button>
+          <button class="tag-btn" type="button" data-tag="科幻" aria-pressed="false">科幻</button>
+          <button class="tag-btn" type="button" data-tag="悬疑" aria-pressed="false">悬疑</button>
+          <button class="tag-btn" type="button" data-tag="喜剧" aria-pressed="false">喜剧</button>
+          <button class="tag-btn" type="button" data-tag="动画" aria-pressed="false">动画</button>
+          <button class="tag-btn" type="button" data-tag="家庭" aria-pressed="false">家庭</button>
+        </div>
+      </div>
+
+      <p class="result-tip" id="resultTip">当前显示 <b>12</b> 部影片，覆盖剧情、科幻、悬疑、喜剧、动画与家庭六类题材。</p>
+
+      <div class="film-grid" id="filmGrid">
+
+        <article class="film-card" data-tags="剧情 家庭" data-title="逆光海岸 剧情 家庭 海岸 治愈">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-01/640/400" alt="达达兔免费电影院收录影片《逆光海岸》中一家人望向海面的观影场景图" loading="lazy">
+            <span class="badge">热播</span>
+            <span class="score">评分 8.6</span>
+          </div>
+          <div class="film-body">
+            <h3>逆光海岸</h3>
+            <div class="film-meta"><span>2026</span><span>剧情 / 家庭</span><span>118分钟</span></div>
+            <p>老港口的旧灯塔即将拆除，两名阔别多年的兄妹在最后一个夏天重聚，围绕父亲留下的胶片相机重新认识彼此。节奏舒缓、情绪克制，适合喜欢细腻叙事与海岸风光的观众。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">248</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="科幻 悬疑" data-title="零号轨道 科幻 悬疑 太空 谜团">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-02/640/400" alt="科幻悬疑影片《零号轨道》中空间站在黑暗宇宙中运行的影视画面" loading="lazy">
+            <span class="badge">新品</span>
+            <span class="score">评分 8.2</span>
+          </div>
+          <div class="film-body">
+            <h3>零号轨道</h3>
+            <div class="film-meta"><span>2026</span><span>科幻 / 悬疑</span><span>132分钟</span></div>
+            <p>一座废弃空间站意外向地面发回一段三年前的信号。调查员在层层剥离数据时发现，船上每个人都记得同一件事，却给出了完全不同的版本。硬设定与心理悬念并进。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">315</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="喜剧" data-title="街角放映机 喜剧 生活 小城">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-03/640/400" alt="喜剧影片《街角放映机》里小城影院门前人群聚集的观影剧照" loading="lazy">
+            <span class="badge">口碑</span>
+            <span class="score">评分 8.0</span>
+          </div>
+          <div class="film-body">
+            <h3>街角放映机</h3>
+            <div class="film-meta"><span>2025</span><span>喜剧</span><span>104分钟</span></div>
+            <p>小城最后一家放映厅面临关门，老板用一台老式放映机办起"随缘影展"，观众点单、导演缺席、片盘错放，笑料接连发生。轻松不油腻，适合周末放空时观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">197</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="悬疑 剧情" data-title="雾中编号 悬疑 剧情 推理 失踪">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-04/640/400" alt="悬疑剧情影片《雾中编号》里雾天街道与路灯的影视画面" loading="lazy">
+            <span class="badge">高分</span>
+            <span class="score">评分 8.8</span>
+          </div>
+          <div class="film-body">
+            <h3>雾中编号</h3>
+            <div class="film-meta"><span>2026</span><span>悬疑 / 剧情</span><span>126分钟</span></div>
+            <p>连续七天的浓雾里，同一街区出现七个不同编号的报案记录。年轻警员顺着编号倒查，发现每条记录都指向一段被刻意抹去的家庭往事。线索严密，反转落在人物动机上。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">402</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="动画 家庭" data-title="纸鹤飞行队 动画 家庭 冒险 成长">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-05/640/400" alt="动画家庭影片《纸鹤飞行队》中孩童角色放飞纸鹤的插画画面" loading="lazy">
+            <span class="badge">亲子</span>
+            <span class="score">评分 8.4</span>
+          </div>
+          <div class="film-body">
+            <h3>纸鹤飞行队</h3>
+            <div class="film-meta"><span>2026</span><span>动画 / 家庭</span><span>92分钟</span></div>
+            <p>三个孩子用一本折纸手册和想象力，把老屋屋顶变成可以起飞的机场。故事讲成长也讲告别，色彩明快、音乐温暖，适合家长与孩子一起看完再聊几句。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">163</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="剧情" data-title="第七次告别 剧情 情感 都市">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-06/640/400" alt="都市情感影片《第七次告别》里夜晚车站候车人群的摄影画面" loading="lazy">
+            <span class="badge">获奖</span>
+            <span class="score">评分 8.5</span>
+          </div>
+          <div class="film-body">
+            <h3>第七次告别</h3>
+            <div class="film-meta"><span>2025</span><span>剧情</span><span>112分钟</span></div>
+            <p>一对合租三年的陌生人约定，每次分别都要说一次再见。第七次告别却迟迟没有到来，两人在各自的迁徙与选择里，重新学会了如何相处。台词克制，留白耐看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">221</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="科幻 剧情" data-title="潮汐日历 科幻 剧情 时间 海滨">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-07/640/400" alt="科幻剧情影片《潮汐日历》中海水漫过日历的视觉海报" loading="lazy">
+            <span class="badge">推荐</span>
+            <span class="score">评分 8.1</span>
+          </div>
+          <div class="film-body">
+            <h3>潮汐日历</h3>
+            <div class="film-meta"><span>2026</span><span>科幻 / 剧情</span><span>108分钟</span></div>
+            <p>一套预测潮汐的系统开始给出"人生节点"的提示，渔村青年试图用它修补与父亲的裂痕。科幻设定不喧宾夺主，落回家人间的沉默与体谅，适合慢慢看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">178</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="喜剧 家庭" data-title="周末厨房 喜剧 家庭 美食 治愈">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-08/640/400" alt="家庭喜剧影片《周末厨房》里一家人围坐餐桌的温馨剧照" loading="lazy">
+            <span class="badge">治愈</span>
+            <span class="score">评分 7.9</span>
+          </div>
+          <div class="film-body">
+            <h3>周末厨房</h3>
+            <div class="film-meta"><span>2025</span><span>喜剧 / 家庭</span><span>98分钟</span></div>
+            <p>一家三代为了要回一份祖传菜谱，被迫在每周六共做一桌饭。从互相挑刺到默契配合，食材与笑话一起下锅。烟火气十足，看完容易想吃夜宵。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">134</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="悬疑 科幻" data-title="回声协议 悬疑 科幻 人工智能 加密">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-09/640/400" alt="悬疑科幻影片《回声协议》中数据中心走廊的冷色调画面" loading="lazy">
+            <span class="badge">烧脑</span>
+            <span class="score">评分 8.3</span>
+          </div>
+          <div class="film-body">
+            <h3>回声协议</h3>
+            <div class="film-meta"><span>2026</span><span>悬疑 / 科幻</span><span>121分钟</span></div>
+            <p>一份加密音频在不同设备上播放会说出不同内容，安全顾问与语言学教授联手解码。全片信息密度高，建议关闭弹幕、按顺序观看，结尾十分钟值得再看一遍。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">289</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="剧情 悬疑" data-title="河岸来客 剧情 悬疑 小城 推理">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-10/640/400" alt="剧情悬疑影片《河岸来客》中河堤与远山的黄昏景色" loading="lazy">
+            <span class="badge">新片</span>
+            <span class="score">评分 8.0</span>
+          </div>
+          <div class="film-body">
+            <h3>河岸来客</h3>
+            <div class="film-meta"><span>2026</span><span>剧情 / 悬疑</span><span>115分钟</span></div>
+            <p>一个陌生人在渡口镇住了下来，镇上关于十年前那场 floods 的说法开始松动。影片以河水的涨落作为叙事节拍，缓慢而有力，适合喜欢氛围感的观众。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">156</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="动画 科幻" data-title="萤火工坊 动画 科幻 幻想 机械">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-11/640/400" alt="动画科幻影片《萤火工坊》中发光机械萤火虫的插画画面" loading="lazy">
+            <span class="badge">视觉</span>
+            <span class="score">评分 8.2</span>
+          </div>
+          <div class="film-body">
+            <h3>萤火工坊</h3>
+            <div class="film-meta"><span>2025</span><span>动画 / 科幻</span><span>96分钟</span></div>
+            <p>机械师少女为小镇修复一台会发光的旧装置，却意外唤醒了沉睡的城市记忆。画面质感突出，光影设计细致，是一部适合在安静环境里完整看完的动画长片。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">144</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="喜剧 悬疑" data-title="乌龙侦探社 喜剧 悬疑 轻松 破案">
+          <div class="film-thumb">
+            <img src="https://picsum.photos/seed/ddt-12/640/400" alt="轻松喜剧影片《乌龙侦探社》中侦探社办公室的复古陈设" loading="lazy">
+            <span class="badge">下饭</span>
+            <span class="score">评分 7.8</span>
+          </div>
+          <div class="film-body">
+            <h3>乌龙侦探社</h3>
+            <div class="film-meta"><span>2025</span><span>喜剧 / 悬疑</span><span>102分钟</span></div>
+            <p>三个根本不专业的人开了一家侦探社，第一个委托就闹出连环乌龙，却误打误撞破了真正的案子。节奏轻快、包袱密集，适合当作放松时段的轻松观影选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♥ 赞 <span class="like-num">121</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy-btn" type="button">复制本页</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyState" hidden>
+          没有找到匹配的影片，换个关键词试试，或点击"全部"重置筛选。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">观影指南</span>
+        <h2>在达达兔免费电影院找片，可以更省时间</h2>
+        <p>很多人打开观影页面后，最容易卡住的一步不是播放，而是"不知道看什么"。下面这套顺序，是达达兔免费电影院长期整理片单时总结出来的找片思路，配合页面的标签筛选与关键词搜索，能明显减少来回翻找的时间。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>四步找到今晚想看的电影</h3>
+          <ol class="guide-list">
+            <li>
+              <span class="guide-num">1</span>
+              <div><strong>先定情绪，再定类型</strong><span>想放松就选喜剧与动画，想沉浸就选剧情与悬疑。达达兔免费电影院的标签按情绪倾向排列，比单纯按年份翻页更快命中。</span></div>
+            </li>
+            <li>
+              <span class="guide-num">2</span>
+              <div><strong>用关键词缩小范围</strong><span>在搜索框输入片名片段、题材词或主题词，例如"海岸""推理""家庭"，页面会即时联动过滤，不用刷新、不用跳转。</span></div>
+            </li>
+            <li>
+              <span class="guide-num">3</span>
+              <div><strong>看评分也要看简介</strong><span>评分反映整体口碑，简介决定是否合口味。列表页保留了时长与年份，方便判断是否适合当下的空余时间。</span></div>
+            </li>
+            <li>
+              <span class="guide-num">4</span>
+              <div><strong>收藏留待下次</strong><span>暂时没时间观看的影片可以点收藏，按钮状态会保留在当前页面，稍后回来不用重新搜索一遍。</span></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="panel">
+          <h3>片单整理的三条原则</h3>
+          <p>达达兔电影资源的整理并不追求条目数量，而更看重"是否能被找到"。因此我们坚持三条原则：一是分类必须互斥清晰，避免同一部片被贴上十几个互相矛盾的标签；二是简介不剧透关键结局，只保留氛围与看点；三是每条内容都标注年份与时长，让选择建立在信息完整的基础上。</p>
+          <p>此外，在线免费观影的体验很大程度取决于页面本身是否清爽。本页面不设自动播放、不强制弹窗，筛选项全部在本地完成，既减少等待，也让浏览过程更连贯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选影单 -->
+  <section id="picks" style="background:#eef0fa">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">精选影单</span>
+        <h2>三个主题影单，按场景直接开看</h2>
+        <p>把片单按观看场景重新编排，是达达兔免费电影院一直坚持的做法。同样的十二部影片，放进不同主题里，就等于给了观众三条可以立刻执行的路线。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-date">影单一 · 夜间沉浸</span>
+          <h3>适合关灯后细看的三部</h3>
+          <p>《雾中编号》《零号轨道》《回声协议》共同点是信息量大、层次分明，需要相对安静的环境。达达兔免费电影院建议按顺序观看，先看悬念铺陈最慢的一部，再看结构最复杂的一部，最后用人物动机最重的一部收尾。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">影单二 · 周末轻松</span>
+          <h3>带一点笑意又不失余味的四部</h3>
+          <p>《街角放映机》《周末厨房》《乌龙侦探社》《第七次告别》都不依赖强刺激的情节推进，适合在周末午后播放。前两部偏烟火气，第三部专注笑话密度，最后一部在轻松外壳下留有余地。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">影单三 · 亲子共看</span>
+          <h3>家长和孩子都能看下去的三部</h3>
+          <p>《纸鹤飞行队》《萤火工坊》《逆光海岸》在画面与情绪上都比较温和。前两部适合低龄观众，第三部更适合稍大的孩子，可以围绕"告别"和"记得"两个话题展开简单交流。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">观影资讯</span>
+        <h2>近期片单动态与口碑变化</h2>
+        <p>片库更新与口碑浮动会同步体现在这里。达达兔电影资源栏目每天梳理一次新上线条目与观众反馈，把变化写清楚，方便老观众回看差异、新观众快速了解当前热度分布。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-date">2026-12-03</span>
+          <h3>《雾中编号》口碑继续上行</h3>
+          <p>上映一周后，关于叙事结构的讨论明显增多，评分由 8.5 升至 8.8。评论区高频提到的关键词是"线索回收"和"人物动机"，说明观众更认可它的故事完成度，而非段子或视觉奇观。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026-12-02</span>
+          <h3>科幻题材条目集中更新</h3>
+          <p>本周片库新增与调整的科幻条目达到四部，《零号轨道》与《回声协议》的检索量排在同类前列。达达兔免费电影院已为它们补全时长与年份字段，便于按空余时间做初步筛选。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026-12-01</span>
+          <h3>家庭题材热度回升</h3>
+          <p>临近节庆，温情与家庭题材的观看需求上升，《周末厨房》和《逆光海岸》的收藏数同步增长。片库已把这两部放到亲子影单的推荐位，减少检索成本。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026-11-29</span>
+          <h3>标签体系完成一轮梳理</h3>
+          <p>原有分类中部分交叉标签合并，喜剧与家庭、悬疑与剧情的边界更清晰。调整后，搜索"推理""治愈"等词得到的结果更集中，误入无关条目的情况明显减少。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">常见问题</span>
+        <h2>关于达达兔免费电影院的几个高频疑问</h2>
+        <p>以下问题来自页面使用过程中最常被提到的部分，涉及找片方式、筛选逻辑与页面功能。点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">达达兔免费电影院的片库多久更新一次？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片库条目按天整理，通常每个工作日至少补充一次，周末会做一轮集中校对。更新内容包括新增条目、调整分类标签以及修正年份与时长等基础字段，保证筛选结果尽可能准确。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持片名片段、类型名称以及主题词，例如"悬疑""海岸""亲子""推理"。搜索会与类型标签同时生效，也就是说，你可以在选定"科幻"之后，再输入"轨道"进一步缩小结果范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存多久？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在当前页面浏览期间，点赞与收藏状态会持续保留，即使切换标签或重新搜索也不会被清空。刷新页面后状态会重置，这是为了避免在公共设备上留下个人记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些影片编号不连续？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>编号用于内部条目管理，下架与合并会导致编号出现空缺。观众看到的列表以检索结果为准，编号并不代表观看顺序，也不影响筛选用法的正确性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端如何更快找到片单入口？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在窄屏设备上，顶部导航会折叠为"导航"按钮，点击后展开页内锚点。直接从首页按钮进入片库筛选区，或用导航跳转到观影指南、精选影单，均可减少滚动距离。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>把想看的先收藏，再慢慢看</h2>
+        <p>达达兔免费电影院希望把在线免费观影的入口做得更清晰：没有多余跳转，没有打断节奏的干扰，只有一条条可以被准确找到的影片信息。把本页加入书签，下次回来继续。</p>
+        <div class="hero-actions" style="justify-content:center;margin-bottom:0">
+          <a class="btn btn-primary" href="#films">回到片库筛选</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn2">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>达达兔免费电影院</h3>
+        <p>聚合在线免费观影推荐与达达兔电影资源导航，以清晰分类、即时筛选和可读性优先的版式，帮助观众在有限时间里找到合适的影片。</p>
+        <p>内容仅用于影片信息整理与观影参考，页面不提供下载与存储服务。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#films">热播片库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#picks">精选影单</a></li>
+          <li><a href="#news">观影资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>推荐关键词</h3>
+        <ul>
+          <li><a href="#films">达达兔电影资源</a></li>
+          <li><a href="#films">在线免费观影</a></li>
+          <li><a href="#picks">免费电影推荐</a></li>
+          <li><a href="#guide">高分影单整理</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 达达兔免费电影院 · 本站内容定期校对更新</span>
+      <span>页面结构遵循语义化与响应式设计规范</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.film-card'));
+  var resultTip = document.getElementById('resultTip');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (card.getAttribute('data-title') || '') + ' ' + (card.textContent || '');
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var qOk = q === '' || text.toLowerCase().indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    var label = activeTag === '全部' ? '全部题材' : '「' + activeTag + '」题材';
+    resultTip.innerHTML = '当前显示 <b>' + shown + '</b> 部影片（' + label + '）' +
+      (q ? '，关键词：<b>' + q.replace(/</g,'&lt;') + '</b>' : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  function bindCardActions(){
+    document.querySelectorAll('.like-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var numEl = btn.querySelector('.like-num');
+        var liked = btn.classList.toggle('liked');
+        btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        var base = parseInt(numEl.getAttribute('data-base') || numEl.textContent, 10);
+        numEl.setAttribute('data-base', base);
+        numEl.textContent = liked ? base + 1 : base;
+      });
+    });
+    document.querySelectorAll('.save-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var saved = btn.classList.toggle('saved');
+        btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏清单' : '已取消收藏');
+      });
+    });
+    document.querySelectorAll('.copy-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var url = location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(url).then(function(){
+            showToast('页面链接已复制');
+          }).catch(function(){
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        }else{
+          try{
+            var ta = document.createElement('textarea');
+            ta.value = url; document.body.appendChild(ta); ta.select();
+            document.execCommand('copy'); document.body.removeChild(ta);
+            showToast('页面链接已复制');
+          }catch(e){
+            showToast('复制失败，请手动复制地址栏链接');
+          }
+        }
+      });
+    });
+  }
+  bindCardActions();
+
+  /* ---------- 分享按钮 ---------- */
+  function shareHandler(){
+    if(navigator.share){
+      navigator.share({
+        title:'达达兔免费电影院',
+        text:'在线免费观影推荐与达达兔电影资源导航',
+        url: location.href
+      }).catch(function(){});
+    }else{
+      showToast('分享链接：' + location.href);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', shareHandler);
+  document.getElementById('shareBtn2').addEventListener('click', shareHandler);
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['films','guide','picks','news','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var on = a.getAttribute('href') === '#' + en.target.id;
+            a.classList.toggle('active', on);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+
+  /* ---------- 初始化统计 ---------- */
+  document.getElementById('statFilms').textContent = String(cards.length);
+  applyFilter();
+})();
+</script>
+</body>
+</html>
